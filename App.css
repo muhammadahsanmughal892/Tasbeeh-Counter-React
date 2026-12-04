@@ -1,0 +1,23 @@
+.counter {
+  background-color: skyblue;
+  margin-bottom: 24px;
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+}
+
+.counter button{
+  width: 100px;
+  height: 45px;
+  font-size: 18px;
+  padding: 10px;
+  margin: 8px;
+}
+
+body{
+  background-color: aliceblue;
+}
+
+
